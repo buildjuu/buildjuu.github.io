@@ -1,6 +1,6 @@
 # bijuu's builds
 
-A small gallery of web apps and tools I've built, published with GitHub Pages at <https://bijuumaki.github.io>. The site is a single static page (`index.html`) with card thumbnails in `thumbs/`.
+A small gallery of web apps and tools I've built, published with GitHub Pages at <https://buildjuu.github.io>. The site is a single static page (`index.html`) with card thumbnails in `thumbs/`.
 
 ## AI disclosure
 
